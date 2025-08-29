@@ -1,0 +1,467 @@
+    @layer reset, support;
+    @import "https://unpkg.com/open-props/sizes.min.css" layer(support.design-system);
+    @import "https://unpkg.com/open-props/fonts.min.css" layer(support.design-system);
+    @import "https://unpkg.com/open-props/aspects.min.css" layer(support.design-system);
+
+    /* 
+   Inspired by Adam Argyle’s work on v2 colors:  
+   https://codepen.io/argyleink/pen/eYxJJbr
+   */
+
+    html {
+
+      /* Progressive hue rotation across all tonal steps */
+      --palette-hue-rotate-by: 0;
+
+      /* Base chroma for all palettes, except natural tones (gray and stone) */
+      --palette-chroma: 0.9;
+
+      /* Chroma control specifically for natural tones (gray and stone) */
+      --gray-chroma: 0.01;
+
+      /* Base hue angle (0–360) for each color palette */
+      --gray-hue: 248;
+      --stone-hue: 197;
+      --red-hue: 26;
+      --pink-hue: 18;
+      --purple-hue: 323;
+      --violet-hue: 288;
+      --indigo-hue: 279;
+      --blue-hue: 254;
+      --cyan-hue: 220;
+      --teal-hue: 203;
+      --green-hue: 147;
+      --lime-hue: 132;
+      --yellow-hue: 90;
+      --orange-hue: 71;
+      --choco-hue: 45;
+      --brown-hue: 57;
+      --sand-hue: 86;
+      --camo-hue: 108;
+      --jungle-hue: 127;
+
+
+
+      /* Gray */
+      --gray-0: oklch(99% var(--gray-chroma, none) var(--gray-hue, none));
+      --gray-1: oklch(98% var(--gray-chroma, none) var(--gray-hue, none));
+      --gray-2: oklch(96% var(--gray-chroma, none) var(--gray-hue, none));
+      --gray-3: oklch(91% var(--gray-chroma, none) var(--gray-hue, none));
+      --gray-4: oklch(83% var(--gray-chroma, none) var(--gray-hue, none));
+      --gray-5: oklch(74% var(--gray-chroma, none) var(--gray-hue, none));
+      --gray-6: oklch(66% var(--gray-chroma, none) var(--gray-hue, none));
+      --gray-7: oklch(57% var(--gray-chroma, none) var(--gray-hue, none));
+      --gray-8: oklch(49% var(--gray-chroma, none) var(--gray-hue, none));
+      --gray-9: oklch(44% var(--gray-chroma, none) var(--gray-hue, none));
+      --gray-10: oklch(40% var(--gray-chroma, none) var(--gray-hue, none));
+      --gray-11: oklch(36% var(--gray-chroma, none) var(--gray-hue, none));
+      --gray-12: oklch(31% var(--gray-chroma, none) var(--gray-hue, none));
+      --gray-13: oklch(27% var(--gray-chroma, none) var(--gray-hue, none));
+      --gray-14: oklch(23% var(--gray-chroma, none) var(--gray-hue, none));
+      --gray-15: oklch(18% var(--gray-chroma, none) var(--gray-hue, none));
+
+      /* Stone */
+      --stone-0: oklch(99% var(--gray-chroma, none) var(--stone-hue, none));
+      --stone-1: oklch(98% var(--gray-chroma, none) var(--stone-hue, none));
+      --stone-2: oklch(96% var(--gray-chroma, none) var(--stone-hue, none));
+      --stone-3: oklch(91% var(--gray-chroma, none) var(--stone-hue, none));
+      --stone-4: oklch(83% var(--gray-chroma, none) var(--stone-hue, none));
+      --stone-5: oklch(74% var(--gray-chroma, none) var(--stone-hue, none));
+      --stone-6: oklch(66% var(--gray-chroma, none) var(--stone-hue, none));
+      --stone-7: oklch(57% var(--gray-chroma, none) var(--stone-hue, none));
+      --stone-8: oklch(49% var(--gray-chroma, none) var(--stone-hue, none));
+      --stone-9: oklch(44% var(--gray-chroma, none) var(--stone-hue, none));
+      --stone-10: oklch(40% var(--gray-chroma, none) var(--stone-hue, none));
+      --stone-11: oklch(36% var(--gray-chroma, none) var(--stone-hue, none));
+      --stone-12: oklch(31% var(--gray-chroma, none) var(--stone-hue, none));
+      --stone-13: oklch(27% var(--gray-chroma, none) var(--stone-hue, none));
+      --stone-14: oklch(23% var(--gray-chroma, none) var(--stone-hue, none));
+      --stone-15: oklch(18% var(--gray-chroma, none) var(--stone-hue, none));
+
+      /* Red */
+      --red-0: oklch(99% calc(0.03 * var(--palette-chroma, 1)) calc(var(--red-hue) + (0 * var(--palette-hue-rotate-by))));
+      --red-1: oklch(98% calc(0.06 * var(--palette-chroma, 1)) calc(var(--red-hue) + (1 * var(--palette-hue-rotate-by))));
+      --red-2: oklch(96% calc(0.1 * var(--palette-chroma, 1)) calc(var(--red-hue) + (2 * var(--palette-hue-rotate-by))));
+      --red-3: oklch(91% calc(0.12 * var(--palette-chroma, 1)) calc(var(--red-hue) + (3 * var(--palette-hue-rotate-by))));
+      --red-4: oklch(83% calc(0.16 * var(--palette-chroma, 1)) calc(var(--red-hue) + (4 * var(--palette-hue-rotate-by))));
+      --red-5: oklch(74% calc(0.19 * var(--palette-chroma, 1)) calc(var(--red-hue) + (5 * var(--palette-hue-rotate-by))));
+      --red-6: oklch(66% calc(0.2 * var(--palette-chroma, 1)) calc(var(--red-hue) + (6 * var(--palette-hue-rotate-by))));
+      --red-7: oklch(57% calc(0.21 * var(--palette-chroma, 1)) calc(var(--red-hue) + (7 * var(--palette-hue-rotate-by))));
+      --red-8: oklch(49% calc(0.2 * var(--palette-chroma, 1)) calc(var(--red-hue) + (8 * var(--palette-hue-rotate-by))));
+      --red-9: oklch(44% calc(0.19 * var(--palette-chroma, 1)) calc(var(--red-hue) + (9 * var(--palette-hue-rotate-by))));
+      --red-10: oklch(40% calc(0.17 * var(--palette-chroma, 1)) calc(var(--red-hue) + (10 * var(--palette-hue-rotate-by))));
+      --red-11: oklch(36% calc(0.15 * var(--palette-chroma, 1)) calc(var(--red-hue) + (11 * var(--palette-hue-rotate-by))));
+      --red-12: oklch(31% calc(0.12 * var(--palette-chroma, 1)) calc(var(--red-hue) + (12 * var(--palette-hue-rotate-by))));
+      --red-13: oklch(27% calc(0.09 * var(--palette-chroma, 1)) calc(var(--red-hue) + (13 * var(--palette-hue-rotate-by))));
+      --red-14: oklch(23% calc(0.07 * var(--palette-chroma, 1)) calc(var(--red-hue) + (14 * var(--palette-hue-rotate-by))));
+      --red-15: oklch(18% calc(0.05 * var(--palette-chroma, 1)) calc(var(--red-hue) + (15 * var(--palette-hue-rotate-by))));
+
+      /* Pink */
+      --pink-0: oklch(99% calc(0.03 * var(--palette-chroma, 1)) calc(var(--pink-hue) + (0 * var(--palette-hue-rotate-by))));
+      --pink-1: oklch(98% calc(0.06 * var(--palette-chroma, 1)) calc(var(--pink-hue) + (1 * var(--palette-hue-rotate-by))));
+      --pink-2: oklch(96% calc(0.1 * var(--palette-chroma, 1)) calc(var(--pink-hue) + (2 * var(--palette-hue-rotate-by))));
+      --pink-3: oklch(91% calc(0.12 * var(--palette-chroma, 1)) calc(var(--pink-hue) + (3 * var(--palette-hue-rotate-by))));
+      --pink-4: oklch(83% calc(0.16 * var(--palette-chroma, 1)) calc(var(--pink-hue) + (4 * var(--palette-hue-rotate-by))));
+      --pink-5: oklch(74% calc(0.19 * var(--palette-chroma, 1)) calc(var(--pink-hue) + (5 * var(--palette-hue-rotate-by))));
+      --pink-6: oklch(66% calc(0.2 * var(--palette-chroma, 1)) calc(var(--pink-hue) + (6 * var(--palette-hue-rotate-by))));
+      --pink-7: oklch(57% calc(0.21 * var(--palette-chroma, 1)) calc(var(--pink-hue) + (7 * var(--palette-hue-rotate-by))));
+      --pink-8: oklch(49% calc(0.2 * var(--palette-chroma, 1)) calc(var(--pink-hue) + (8 * var(--palette-hue-rotate-by))));
+      --pink-9: oklch(44% calc(0.19 * var(--palette-chroma, 1)) calc(var(--pink-hue) + (9 * var(--palette-hue-rotate-by))));
+      --pink-10: oklch(40% calc(0.17 * var(--palette-chroma, 1)) calc(var(--pink-hue) + (10 * var(--palette-hue-rotate-by))));
+      --pink-11: oklch(36% calc(0.15 * var(--palette-chroma, 1)) calc(var(--pink-hue) + (11 * var(--palette-hue-rotate-by))));
+      --pink-12: oklch(31% calc(0.12 * var(--palette-chroma, 1)) calc(var(--pink-hue) + (12 * var(--palette-hue-rotate-by))));
+      --pink-13: oklch(27% calc(0.09 * var(--palette-chroma, 1)) calc(var(--pink-hue) + (13 * var(--palette-hue-rotate-by))));
+      --pink-14: oklch(23% calc(0.07 * var(--palette-chroma, 1)) calc(var(--pink-hue) + (14 * var(--palette-hue-rotate-by))));
+      --pink-15: oklch(18% calc(0.05 * var(--palette-chroma, 1)) calc(var(--pink-hue) + (15 * var(--palette-hue-rotate-by))));
+
+      /* Purple */
+      --purple-0: oklch(99% calc(0.03 * var(--palette-chroma, 1)) calc(var(--purple-hue) + (0 * var(--palette-hue-rotate-by))));
+      --purple-1: oklch(98% calc(0.06 * var(--palette-chroma, 1)) calc(var(--purple-hue) + (1 * var(--palette-hue-rotate-by))));
+      --purple-2: oklch(96% calc(0.1 * var(--palette-chroma, 1)) calc(var(--purple-hue) + (2 * var(--palette-hue-rotate-by))));
+      --purple-3: oklch(91% calc(0.12 * var(--palette-chroma, 1)) calc(var(--purple-hue) + (3 * var(--palette-hue-rotate-by))));
+      --purple-4: oklch(83% calc(0.16 * var(--palette-chroma, 1)) calc(var(--purple-hue) + (4 * var(--palette-hue-rotate-by))));
+      --purple-5: oklch(74% calc(0.19 * var(--palette-chroma, 1)) calc(var(--purple-hue) + (5 * var(--palette-hue-rotate-by))));
+      --purple-6: oklch(66% calc(0.2 * var(--palette-chroma, 1)) calc(var(--purple-hue) + (6 * var(--palette-hue-rotate-by))));
+      --purple-7: oklch(57% calc(0.21 * var(--palette-chroma, 1)) calc(var(--purple-hue) + (7 * var(--palette-hue-rotate-by))));
+      --purple-8: oklch(49% calc(0.2 * var(--palette-chroma, 1)) calc(var(--purple-hue) + (8 * var(--palette-hue-rotate-by))));
+      --purple-9: oklch(44% calc(0.19 * var(--palette-chroma, 1)) calc(var(--purple-hue) + (9 * var(--palette-hue-rotate-by))));
+      --purple-10: oklch(40% calc(0.17 * var(--palette-chroma, 1)) calc(var(--purple-hue) + (10 * var(--palette-hue-rotate-by))));
+      --purple-11: oklch(36% calc(0.15 * var(--palette-chroma, 1)) calc(var(--purple-hue) + (11 * var(--palette-hue-rotate-by))));
+      --purple-12: oklch(31% calc(0.12 * var(--palette-chroma, 1)) calc(var(--purple-hue) + (12 * var(--palette-hue-rotate-by))));
+      --purple-13: oklch(27% calc(0.09 * var(--palette-chroma, 1)) calc(var(--purple-hue) + (13 * var(--palette-hue-rotate-by))));
+      --purple-14: oklch(23% calc(0.07 * var(--palette-chroma, 1)) calc(var(--purple-hue) + (14 * var(--palette-hue-rotate-by))));
+      --purple-15: oklch(18% calc(0.05 * var(--palette-chroma, 1)) calc(var(--purple-hue) + (15 * var(--palette-hue-rotate-by))));
+
+      /* Violet */
+      --violet-0: oklch(99% calc(0.03 * var(--palette-chroma, 1)) calc(var(--violet-hue) + (0 * var(--palette-hue-rotate-by))));
+      --violet-1: oklch(98% calc(0.06 * var(--palette-chroma, 1)) calc(var(--violet-hue) + (1 * var(--palette-hue-rotate-by))));
+      --violet-2: oklch(96% calc(0.1 * var(--palette-chroma, 1)) calc(var(--violet-hue) + (2 * var(--palette-hue-rotate-by))));
+      --violet-3: oklch(91% calc(0.12 * var(--palette-chroma, 1)) calc(var(--violet-hue) + (3 * var(--palette-hue-rotate-by))));
+      --violet-4: oklch(83% calc(0.16 * var(--palette-chroma, 1)) calc(var(--violet-hue) + (4 * var(--palette-hue-rotate-by))));
+      --violet-5: oklch(74% calc(0.19 * var(--palette-chroma, 1)) calc(var(--violet-hue) + (5 * var(--palette-hue-rotate-by))));
+      --violet-6: oklch(66% calc(0.2 * var(--palette-chroma, 1)) calc(var(--violet-hue) + (6 * var(--palette-hue-rotate-by))));
+      --violet-7: oklch(57% calc(0.21 * var(--palette-chroma, 1)) calc(var(--violet-hue) + (7 * var(--palette-hue-rotate-by))));
+      --violet-8: oklch(49% calc(0.2 * var(--palette-chroma, 1)) calc(var(--violet-hue) + (8 * var(--palette-hue-rotate-by))));
+      --violet-9: oklch(44% calc(0.19 * var(--palette-chroma, 1)) calc(var(--violet-hue) + (9 * var(--palette-hue-rotate-by))));
+      --violet-10: oklch(40% calc(0.17 * var(--palette-chroma, 1)) calc(var(--violet-hue) + (10 * var(--palette-hue-rotate-by))));
+      --violet-11: oklch(36% calc(0.15 * var(--palette-chroma, 1)) calc(var(--violet-hue) + (11 * var(--palette-hue-rotate-by))));
+      --violet-12: oklch(31% calc(0.12 * var(--palette-chroma, 1)) calc(var(--violet-hue) + (12 * var(--palette-hue-rotate-by))));
+      --violet-13: oklch(27% calc(0.09 * var(--palette-chroma, 1)) calc(var(--violet-hue) + (13 * var(--palette-hue-rotate-by))));
+      --violet-14: oklch(23% calc(0.07 * var(--palette-chroma, 1)) calc(var(--violet-hue) + (14 * var(--palette-hue-rotate-by))));
+      --violet-15: oklch(18% calc(0.05 * var(--palette-chroma, 1)) calc(var(--violet-hue) + (15 * var(--palette-hue-rotate-by))));
+
+      /* Indigo */
+      --indigo-0: oklch(99% calc(0.03 * var(--palette-chroma, 1)) calc(var(--indigo-hue) + (0 * var(--palette-hue-rotate-by))));
+      --indigo-1: oklch(98% calc(0.06 * var(--palette-chroma, 1)) calc(var(--indigo-hue) + (1 * var(--palette-hue-rotate-by))));
+      --indigo-2: oklch(96% calc(0.1 * var(--palette-chroma, 1)) calc(var(--indigo-hue) + (2 * var(--palette-hue-rotate-by))));
+      --indigo-3: oklch(91% calc(0.12 * var(--palette-chroma, 1)) calc(var(--indigo-hue) + (3 * var(--palette-hue-rotate-by))));
+      --indigo-4: oklch(83% calc(0.16 * var(--palette-chroma, 1)) calc(var(--indigo-hue) + (4 * var(--palette-hue-rotate-by))));
+      --indigo-5: oklch(74% calc(0.19 * var(--palette-chroma, 1)) calc(var(--indigo-hue) + (5 * var(--palette-hue-rotate-by))));
+      --indigo-6: oklch(66% calc(0.2 * var(--palette-chroma, 1)) calc(var(--indigo-hue) + (6 * var(--palette-hue-rotate-by))));
+      --indigo-7: oklch(57% calc(0.21 * var(--palette-chroma, 1)) calc(var(--indigo-hue) + (7 * var(--palette-hue-rotate-by))));
+      --indigo-8: oklch(49% calc(0.2 * var(--palette-chroma, 1)) calc(var(--indigo-hue) + (8 * var(--palette-hue-rotate-by))));
+      --indigo-9: oklch(44% calc(0.19 * var(--palette-chroma, 1)) calc(var(--indigo-hue) + (9 * var(--palette-hue-rotate-by))));
+      --indigo-10: oklch(40% calc(0.17 * var(--palette-chroma, 1)) calc(var(--indigo-hue) + (10 * var(--palette-hue-rotate-by))));
+      --indigo-11: oklch(36% calc(0.15 * var(--palette-chroma, 1)) calc(var(--indigo-hue) + (11 * var(--palette-hue-rotate-by))));
+      --indigo-12: oklch(31% calc(0.12 * var(--palette-chroma, 1)) calc(var(--indigo-hue) + (12 * var(--palette-hue-rotate-by))));
+      --indigo-13: oklch(27% calc(0.09 * var(--palette-chroma, 1)) calc(var(--indigo-hue) + (13 * var(--palette-hue-rotate-by))));
+      --indigo-14: oklch(23% calc(0.07 * var(--palette-chroma, 1)) calc(var(--indigo-hue) + (14 * var(--palette-hue-rotate-by))));
+      --indigo-15: oklch(18% calc(0.05 * var(--palette-chroma, 1)) calc(var(--indigo-hue) + (15 * var(--palette-hue-rotate-by))));
+
+      /* Blue */
+      --blue-0: oklch(99% calc(0.03 * var(--palette-chroma, 1)) calc(var(--blue-hue) + (0 * var(--palette-hue-rotate-by))));
+      --blue-1: oklch(98% calc(0.06 * var(--palette-chroma, 1)) calc(var(--blue-hue) + (1 * var(--palette-hue-rotate-by))));
+      --blue-2: oklch(96% calc(0.1 * var(--palette-chroma, 1)) calc(var(--blue-hue) + (2 * var(--palette-hue-rotate-by))));
+      --blue-3: oklch(91% calc(0.12 * var(--palette-chroma, 1)) calc(var(--blue-hue) + (3 * var(--palette-hue-rotate-by))));
+      --blue-4: oklch(83% calc(0.16 * var(--palette-chroma, 1)) calc(var(--blue-hue) + (4 * var(--palette-hue-rotate-by))));
+      --blue-5: oklch(74% calc(0.19 * var(--palette-chroma, 1)) calc(var(--blue-hue) + (5 * var(--palette-hue-rotate-by))));
+      --blue-6: oklch(66% calc(0.2 * var(--palette-chroma, 1)) calc(var(--blue-hue) + (6 * var(--palette-hue-rotate-by))));
+      --blue-7: oklch(57% calc(0.21 * var(--palette-chroma, 1)) calc(var(--blue-hue) + (7 * var(--palette-hue-rotate-by))));
+      --blue-8: oklch(49% calc(0.2 * var(--palette-chroma, 1)) calc(var(--blue-hue) + (8 * var(--palette-hue-rotate-by))));
+      --blue-9: oklch(44% calc(0.19 * var(--palette-chroma, 1)) calc(var(--blue-hue) + (9 * var(--palette-hue-rotate-by))));
+      --blue-10: oklch(40% calc(0.17 * var(--palette-chroma, 1)) calc(var(--blue-hue) + (10 * var(--palette-hue-rotate-by))));
+      --blue-11: oklch(36% calc(0.15 * var(--palette-chroma, 1)) calc(var(--blue-hue) + (11 * var(--palette-hue-rotate-by))));
+      --blue-12: oklch(31% calc(0.12 * var(--palette-chroma, 1)) calc(var(--blue-hue) + (12 * var(--palette-hue-rotate-by))));
+      --blue-13: oklch(27% calc(0.09 * var(--palette-chroma, 1)) calc(var(--blue-hue) + (13 * var(--palette-hue-rotate-by))));
+      --blue-14: oklch(23% calc(0.07 * var(--palette-chroma, 1)) calc(var(--blue-hue) + (14 * var(--palette-hue-rotate-by))));
+      --blue-15: oklch(18% calc(0.05 * var(--palette-chroma, 1)) calc(var(--blue-hue) + (15 * var(--palette-hue-rotate-by))));
+
+      /* Cyan */
+      --cyan-0: oklch(99% calc(0.03 * var(--palette-chroma, 1)) calc(var(--cyan-hue) + (0 * var(--palette-hue-rotate-by))));
+      --cyan-1: oklch(98% calc(0.06 * var(--palette-chroma, 1)) calc(var(--cyan-hue) + (1 * var(--palette-hue-rotate-by))));
+      --cyan-2: oklch(96% calc(0.1 * var(--palette-chroma, 1)) calc(var(--cyan-hue) + (2 * var(--palette-hue-rotate-by))));
+      --cyan-3: oklch(91% calc(0.12 * var(--palette-chroma, 1)) calc(var(--cyan-hue) + (3 * var(--palette-hue-rotate-by))));
+      --cyan-4: oklch(83% calc(0.16 * var(--palette-chroma, 1)) calc(var(--cyan-hue) + (4 * var(--palette-hue-rotate-by))));
+      --cyan-5: oklch(74% calc(0.19 * var(--palette-chroma, 1)) calc(var(--cyan-hue) + (5 * var(--palette-hue-rotate-by))));
+      --cyan-6: oklch(66% calc(0.2 * var(--palette-chroma, 1)) calc(var(--cyan-hue) + (6 * var(--palette-hue-rotate-by))));
+      --cyan-7: oklch(57% calc(0.21 * var(--palette-chroma, 1)) calc(var(--cyan-hue) + (7 * var(--palette-hue-rotate-by))));
+      --cyan-8: oklch(49% calc(0.2 * var(--palette-chroma, 1)) calc(var(--cyan-hue) + (8 * var(--palette-hue-rotate-by))));
+      --cyan-9: oklch(44% calc(0.19 * var(--palette-chroma, 1)) calc(var(--cyan-hue) + (9 * var(--palette-hue-rotate-by))));
+      --cyan-10: oklch(40% calc(0.17 * var(--palette-chroma, 1)) calc(var(--cyan-hue) + (10 * var(--palette-hue-rotate-by))));
+      --cyan-11: oklch(36% calc(0.15 * var(--palette-chroma, 1)) calc(var(--cyan-hue) + (11 * var(--palette-hue-rotate-by))));
+      --cyan-12: oklch(31% calc(0.12 * var(--palette-chroma, 1)) calc(var(--cyan-hue) + (12 * var(--palette-hue-rotate-by))));
+      --cyan-13: oklch(27% calc(0.09 * var(--palette-chroma, 1)) calc(var(--cyan-hue) + (13 * var(--palette-hue-rotate-by))));
+      --cyan-14: oklch(23% calc(0.07 * var(--palette-chroma, 1)) calc(var(--cyan-hue) + (14 * var(--palette-hue-rotate-by))));
+      --cyan-15: oklch(18% calc(0.05 * var(--palette-chroma, 1)) calc(var(--cyan-hue) + (15 * var(--palette-hue-rotate-by))));
+
+      /* Teal */
+      --teal-0: oklch(99% calc(0.03 * var(--palette-chroma, 1)) calc(var(--teal-hue) + (0 * var(--palette-hue-rotate-by))));
+      --teal-1: oklch(98% calc(0.06 * var(--palette-chroma, 1)) calc(var(--teal-hue) + (1 * var(--palette-hue-rotate-by))));
+      --teal-2: oklch(96% calc(0.1 * var(--palette-chroma, 1)) calc(var(--teal-hue) + (2 * var(--palette-hue-rotate-by))));
+      --teal-3: oklch(91% calc(0.12 * var(--palette-chroma, 1)) calc(var(--teal-hue) + (3 * var(--palette-hue-rotate-by))));
+      --teal-4: oklch(83% calc(0.16 * var(--palette-chroma, 1)) calc(var(--teal-hue) + (4 * var(--palette-hue-rotate-by))));
+      --teal-5: oklch(74% calc(0.19 * var(--palette-chroma, 1)) calc(var(--teal-hue) + (5 * var(--palette-hue-rotate-by))));
+      --teal-6: oklch(66% calc(0.2 * var(--palette-chroma, 1)) calc(var(--teal-hue) + (6 * var(--palette-hue-rotate-by))));
+      --teal-7: oklch(57% calc(0.21 * var(--palette-chroma, 1)) calc(var(--teal-hue) + (7 * var(--palette-hue-rotate-by))));
+      --teal-8: oklch(49% calc(0.2 * var(--palette-chroma, 1)) calc(var(--teal-hue) + (8 * var(--palette-hue-rotate-by))));
+      --teal-9: oklch(44% calc(0.19 * var(--palette-chroma, 1)) calc(var(--teal-hue) + (9 * var(--palette-hue-rotate-by))));
+      --teal-10: oklch(40% calc(0.17 * var(--palette-chroma, 1)) calc(var(--teal-hue) + (10 * var(--palette-hue-rotate-by))));
+      --teal-11: oklch(36% calc(0.15 * var(--palette-chroma, 1)) calc(var(--teal-hue) + (11 * var(--palette-hue-rotate-by))));
+      --teal-12: oklch(31% calc(0.12 * var(--palette-chroma, 1)) calc(var(--teal-hue) + (12 * var(--palette-hue-rotate-by))));
+      --teal-13: oklch(27% calc(0.09 * var(--palette-chroma, 1)) calc(var(--teal-hue) + (13 * var(--palette-hue-rotate-by))));
+      --teal-14: oklch(23% calc(0.07 * var(--palette-chroma, 1)) calc(var(--teal-hue) + (14 * var(--palette-hue-rotate-by))));
+      --teal-15: oklch(18% calc(0.05 * var(--palette-chroma, 1)) calc(var(--teal-hue) + (15 * var(--palette-hue-rotate-by))));
+
+      /* Green */
+      --green-0: oklch(99% calc(0.03 * var(--palette-chroma, 1)) calc(var(--green-hue) + (0 * var(--palette-hue-rotate-by))));
+      --green-1: oklch(98% calc(0.06 * var(--palette-chroma, 1)) calc(var(--green-hue) + (1 * var(--palette-hue-rotate-by))));
+      --green-2: oklch(96% calc(0.1 * var(--palette-chroma, 1)) calc(var(--green-hue) + (2 * var(--palette-hue-rotate-by))));
+      --green-3: oklch(91% calc(0.12 * var(--palette-chroma, 1)) calc(var(--green-hue) + (3 * var(--palette-hue-rotate-by))));
+      --green-4: oklch(83% calc(0.16 * var(--palette-chroma, 1)) calc(var(--green-hue) + (4 * var(--palette-hue-rotate-by))));
+      --green-5: oklch(74% calc(0.19 * var(--palette-chroma, 1)) calc(var(--green-hue) + (5 * var(--palette-hue-rotate-by))));
+      --green-6: oklch(66% calc(0.2 * var(--palette-chroma, 1)) calc(var(--green-hue) + (6 * var(--palette-hue-rotate-by))));
+      --green-7: oklch(57% calc(0.21 * var(--palette-chroma, 1)) calc(var(--green-hue) + (7 * var(--palette-hue-rotate-by))));
+      --green-8: oklch(49% calc(0.2 * var(--palette-chroma, 1)) calc(var(--green-hue) + (8 * var(--palette-hue-rotate-by))));
+      --green-9: oklch(44% calc(0.19 * var(--palette-chroma, 1)) calc(var(--green-hue) + (9 * var(--palette-hue-rotate-by))));
+      --green-10: oklch(40% calc(0.17 * var(--palette-chroma, 1)) calc(var(--green-hue) + (10 * var(--palette-hue-rotate-by))));
+      --green-11: oklch(36% calc(0.15 * var(--palette-chroma, 1)) calc(var(--green-hue) + (11 * var(--palette-hue-rotate-by))));
+      --green-12: oklch(31% calc(0.12 * var(--palette-chroma, 1)) calc(var(--green-hue) + (12 * var(--palette-hue-rotate-by))));
+      --green-13: oklch(27% calc(0.09 * var(--palette-chroma, 1)) calc(var(--green-hue) + (13 * var(--palette-hue-rotate-by))));
+      --green-14: oklch(23% calc(0.07 * var(--palette-chroma, 1)) calc(var(--green-hue) + (14 * var(--palette-hue-rotate-by))));
+      --green-15: oklch(18% calc(0.05 * var(--palette-chroma, 1)) calc(var(--green-hue) + (15 * var(--palette-hue-rotate-by))));
+
+      /* Lime */
+      --lime-0: oklch(99% calc(0.03 * var(--palette-chroma, 1)) calc(var(--lime-hue) + (0 * var(--palette-hue-rotate-by))));
+      --lime-1: oklch(98% calc(0.06 * var(--palette-chroma, 1)) calc(var(--lime-hue) + (1 * var(--palette-hue-rotate-by))));
+      --lime-2: oklch(96% calc(0.1 * var(--palette-chroma, 1)) calc(var(--lime-hue) + (2 * var(--palette-hue-rotate-by))));
+      --lime-3: oklch(91% calc(0.12 * var(--palette-chroma, 1)) calc(var(--lime-hue) + (3 * var(--palette-hue-rotate-by))));
+      --lime-4: oklch(83% calc(0.16 * var(--palette-chroma, 1)) calc(var(--lime-hue) + (4 * var(--palette-hue-rotate-by))));
+      --lime-5: oklch(74% calc(0.19 * var(--palette-chroma, 1)) calc(var(--lime-hue) + (5 * var(--palette-hue-rotate-by))));
+      --lime-6: oklch(66% calc(0.2 * var(--palette-chroma, 1)) calc(var(--lime-hue) + (6 * var(--palette-hue-rotate-by))));
+      --lime-7: oklch(57% calc(0.21 * var(--palette-chroma, 1)) calc(var(--lime-hue) + (7 * var(--palette-hue-rotate-by))));
+      --lime-8: oklch(49% calc(0.2 * var(--palette-chroma, 1)) calc(var(--lime-hue) + (8 * var(--palette-hue-rotate-by))));
+      --lime-9: oklch(44% calc(0.19 * var(--palette-chroma, 1)) calc(var(--lime-hue) + (9 * var(--palette-hue-rotate-by))));
+      --lime-10: oklch(40% calc(0.17 * var(--palette-chroma, 1)) calc(var(--lime-hue) + (10 * var(--palette-hue-rotate-by))));
+      --lime-11: oklch(36% calc(0.15 * var(--palette-chroma, 1)) calc(var(--lime-hue) + (11 * var(--palette-hue-rotate-by))));
+      --lime-12: oklch(31% calc(0.12 * var(--palette-chroma, 1)) calc(var(--lime-hue) + (12 * var(--palette-hue-rotate-by))));
+      --lime-13: oklch(27% calc(0.09 * var(--palette-chroma, 1)) calc(var(--lime-hue) + (13 * var(--palette-hue-rotate-by))));
+      --lime-14: oklch(23% calc(0.07 * var(--palette-chroma, 1)) calc(var(--lime-hue) + (14 * var(--palette-hue-rotate-by))));
+      --lime-15: oklch(18% calc(0.05 * var(--palette-chroma, 1)) calc(var(--lime-hue) + (15 * var(--palette-hue-rotate-by))));
+
+      /* Yellow */
+      --yellow-0: oklch(99% calc(0.03 * var(--palette-chroma, 1)) calc(var(--yellow-hue) + (0 * var(--palette-hue-rotate-by))));
+      --yellow-1: oklch(98% calc(0.06 * var(--palette-chroma, 1)) calc(var(--yellow-hue) + (1 * var(--palette-hue-rotate-by))));
+      --yellow-2: oklch(96% calc(0.1 * var(--palette-chroma, 1)) calc(var(--yellow-hue) + (2 * var(--palette-hue-rotate-by))));
+      --yellow-3: oklch(91% calc(0.12 * var(--palette-chroma, 1)) calc(var(--yellow-hue) + (3 * var(--palette-hue-rotate-by))));
+      --yellow-4: oklch(83% calc(0.16 * var(--palette-chroma, 1)) calc(var(--yellow-hue) + (4 * var(--palette-hue-rotate-by))));
+      --yellow-5: oklch(74% calc(0.19 * var(--palette-chroma, 1)) calc(var(--yellow-hue) + (5 * var(--palette-hue-rotate-by))));
+      --yellow-6: oklch(66% calc(0.2 * var(--palette-chroma, 1)) calc(var(--yellow-hue) + (6 * var(--palette-hue-rotate-by))));
+      --yellow-7: oklch(57% calc(0.21 * var(--palette-chroma, 1)) calc(var(--yellow-hue) + (7 * var(--palette-hue-rotate-by))));
+      --yellow-8: oklch(49% calc(0.2 * var(--palette-chroma, 1)) calc(var(--yellow-hue) + (8 * var(--palette-hue-rotate-by))));
+      --yellow-9: oklch(44% calc(0.19 * var(--palette-chroma, 1)) calc(var(--yellow-hue) + (9 * var(--palette-hue-rotate-by))));
+      --yellow-10: oklch(40% calc(0.17 * var(--palette-chroma, 1)) calc(var(--yellow-hue) + (10 * var(--palette-hue-rotate-by))));
+      --yellow-11: oklch(36% calc(0.15 * var(--palette-chroma, 1)) calc(var(--yellow-hue) + (11 * var(--palette-hue-rotate-by))));
+      --yellow-12: oklch(31% calc(0.12 * var(--palette-chroma, 1)) calc(var(--yellow-hue) + (12 * var(--palette-hue-rotate-by))));
+      --yellow-13: oklch(27% calc(0.09 * var(--palette-chroma, 1)) calc(var(--yellow-hue) + (13 * var(--palette-hue-rotate-by))));
+      --yellow-14: oklch(23% calc(0.07 * var(--palette-chroma, 1)) calc(var(--yellow-hue) + (14 * var(--palette-hue-rotate-by))));
+      --yellow-15: oklch(18% calc(0.05 * var(--palette-chroma, 1)) calc(var(--yellow-hue) + (15 * var(--palette-hue-rotate-by))));
+
+      /* Orange */
+      --orange-0: oklch(99% calc(0.03 * var(--palette-chroma, 1)) calc(var(--orange-hue) + (0 * var(--palette-hue-rotate-by))));
+      --orange-1: oklch(98% calc(0.06 * var(--palette-chroma, 1)) calc(var(--orange-hue) + (1 * var(--palette-hue-rotate-by))));
+      --orange-2: oklch(96% calc(0.1 * var(--palette-chroma, 1)) calc(var(--orange-hue) + (2 * var(--palette-hue-rotate-by))));
+      --orange-3: oklch(91% calc(0.12 * var(--palette-chroma, 1)) calc(var(--orange-hue) + (3 * var(--palette-hue-rotate-by))));
+      --orange-4: oklch(83% calc(0.16 * var(--palette-chroma, 1)) calc(var(--orange-hue) + (4 * var(--palette-hue-rotate-by))));
+      --orange-5: oklch(74% calc(0.19 * var(--palette-chroma, 1)) calc(var(--orange-hue) + (5 * var(--palette-hue-rotate-by))));
+      --orange-6: oklch(66% calc(0.2 * var(--palette-chroma, 1)) calc(var(--orange-hue) + (6 * var(--palette-hue-rotate-by))));
+      --orange-7: oklch(57% calc(0.21 * var(--palette-chroma, 1)) calc(var(--orange-hue) + (7 * var(--palette-hue-rotate-by))));
+      --orange-8: oklch(49% calc(0.2 * var(--palette-chroma, 1)) calc(var(--orange-hue) + (8 * var(--palette-hue-rotate-by))));
+      --orange-9: oklch(44% calc(0.19 * var(--palette-chroma, 1)) calc(var(--orange-hue) + (9 * var(--palette-hue-rotate-by))));
+      --orange-10: oklch(40% calc(0.17 * var(--palette-chroma, 1)) calc(var(--orange-hue) + (10 * var(--palette-hue-rotate-by))));
+      --orange-11: oklch(36% calc(0.15 * var(--palette-chroma, 1)) calc(var(--orange-hue) + (11 * var(--palette-hue-rotate-by))));
+      --orange-12: oklch(31% calc(0.12 * var(--palette-chroma, 1)) calc(var(--orange-hue) + (12 * var(--palette-hue-rotate-by))));
+      --orange-13: oklch(27% calc(0.09 * var(--palette-chroma, 1)) calc(var(--orange-hue) + (13 * var(--palette-hue-rotate-by))));
+      --orange-14: oklch(23% calc(0.07 * var(--palette-chroma, 1)) calc(var(--orange-hue) + (14 * var(--palette-hue-rotate-by))));
+      --orange-15: oklch(18% calc(0.05 * var(--palette-chroma, 1)) calc(var(--orange-hue) + (15 * var(--palette-hue-rotate-by))));
+
+      /* Choco */
+      --choco-0: oklch(99% calc(0.03 * var(--palette-chroma, 1)) calc(var(--choco-hue) + (0 * var(--palette-hue-rotate-by))));
+      --choco-1: oklch(98% calc(0.06 * var(--palette-chroma, 1)) calc(var(--choco-hue) + (1 * var(--palette-hue-rotate-by))));
+      --choco-2: oklch(96% calc(0.1 * var(--palette-chroma, 1)) calc(var(--choco-hue) + (2 * var(--palette-hue-rotate-by))));
+      --choco-3: oklch(91% calc(0.12 * var(--palette-chroma, 1)) calc(var(--choco-hue) + (3 * var(--palette-hue-rotate-by))));
+      --choco-4: oklch(83% calc(0.16 * var(--palette-chroma, 1)) calc(var(--choco-hue) + (4 * var(--palette-hue-rotate-by))));
+      --choco-5: oklch(74% calc(0.19 * var(--palette-chroma, 1)) calc(var(--choco-hue) + (5 * var(--palette-hue-rotate-by))));
+      --choco-6: oklch(66% calc(0.2 * var(--palette-chroma, 1)) calc(var(--choco-hue) + (6 * var(--palette-hue-rotate-by))));
+      --choco-7: oklch(57% calc(0.21 * var(--palette-chroma, 1)) calc(var(--choco-hue) + (7 * var(--palette-hue-rotate-by))));
+      --choco-8: oklch(49% calc(0.2 * var(--palette-chroma, 1)) calc(var(--choco-hue) + (8 * var(--palette-hue-rotate-by))));
+      --choco-9: oklch(44% calc(0.19 * var(--palette-chroma, 1)) calc(var(--choco-hue) + (9 * var(--palette-hue-rotate-by))));
+      --choco-10: oklch(40% calc(0.17 * var(--palette-chroma, 1)) calc(var(--choco-hue) + (10 * var(--palette-hue-rotate-by))));
+      --choco-11: oklch(36% calc(0.15 * var(--palette-chroma, 1)) calc(var(--choco-hue) + (11 * var(--palette-hue-rotate-by))));
+      --choco-12: oklch(31% calc(0.12 * var(--palette-chroma, 1)) calc(var(--choco-hue) + (12 * var(--palette-hue-rotate-by))));
+      --choco-13: oklch(27% calc(0.09 * var(--palette-chroma, 1)) calc(var(--choco-hue) + (13 * var(--palette-hue-rotate-by))));
+      --choco-14: oklch(23% calc(0.07 * var(--palette-chroma, 1)) calc(var(--choco-hue) + (14 * var(--palette-hue-rotate-by))));
+      --choco-15: oklch(18% calc(0.05 * var(--palette-chroma, 1)) calc(var(--choco-hue) + (15 * var(--palette-hue-rotate-by))));
+
+      /* Brown */
+      --brown-0: oklch(99% calc(0.03 * var(--palette-chroma, 1)) calc(var(--brown-hue) + (0 * var(--palette-hue-rotate-by))));
+      --brown-1: oklch(98% calc(0.06 * var(--palette-chroma, 1)) calc(var(--brown-hue) + (1 * var(--palette-hue-rotate-by))));
+      --brown-2: oklch(96% calc(0.1 * var(--palette-chroma, 1)) calc(var(--brown-hue) + (2 * var(--palette-hue-rotate-by))));
+      --brown-3: oklch(91% calc(0.12 * var(--palette-chroma, 1)) calc(var(--brown-hue) + (3 * var(--palette-hue-rotate-by))));
+      --brown-4: oklch(83% calc(0.16 * var(--palette-chroma, 1)) calc(var(--brown-hue) + (4 * var(--palette-hue-rotate-by))));
+      --brown-5: oklch(74% calc(0.19 * var(--palette-chroma, 1)) calc(var(--brown-hue) + (5 * var(--palette-hue-rotate-by))));
+      --brown-6: oklch(66% calc(0.2 * var(--palette-chroma, 1)) calc(var(--brown-hue) + (6 * var(--palette-hue-rotate-by))));
+      --brown-7: oklch(57% calc(0.21 * var(--palette-chroma, 1)) calc(var(--brown-hue) + (7 * var(--palette-hue-rotate-by))));
+      --brown-8: oklch(49% calc(0.2 * var(--palette-chroma, 1)) calc(var(--brown-hue) + (8 * var(--palette-hue-rotate-by))));
+      --brown-9: oklch(44% calc(0.19 * var(--palette-chroma, 1)) calc(var(--brown-hue) + (9 * var(--palette-hue-rotate-by))));
+      --brown-10: oklch(40% calc(0.17 * var(--palette-chroma, 1)) calc(var(--brown-hue) + (10 * var(--palette-hue-rotate-by))));
+      --brown-11: oklch(36% calc(0.15 * var(--palette-chroma, 1)) calc(var(--brown-hue) + (11 * var(--palette-hue-rotate-by))));
+      --brown-12: oklch(31% calc(0.12 * var(--palette-chroma, 1)) calc(var(--brown-hue) + (12 * var(--palette-hue-rotate-by))));
+      --brown-13: oklch(27% calc(0.09 * var(--palette-chroma, 1)) calc(var(--brown-hue) + (13 * var(--palette-hue-rotate-by))));
+      --brown-14: oklch(23% calc(0.07 * var(--palette-chroma, 1)) calc(var(--brown-hue) + (14 * var(--palette-hue-rotate-by))));
+      --brown-15: oklch(18% calc(0.05 * var(--palette-chroma, 1)) calc(var(--brown-hue) + (15 * var(--palette-hue-rotate-by))));
+
+      /* Sand */
+      --sand-0: oklch(99% calc(0.03 * var(--palette-chroma, 1)) calc(var(--sand-hue) + (0 * var(--palette-hue-rotate-by))));
+      --sand-1: oklch(98% calc(0.06 * var(--palette-chroma, 1)) calc(var(--sand-hue) + (1 * var(--palette-hue-rotate-by))));
+      --sand-2: oklch(96% calc(0.1 * var(--palette-chroma, 1)) calc(var(--sand-hue) + (2 * var(--palette-hue-rotate-by))));
+      --sand-3: oklch(91% calc(0.12 * var(--palette-chroma, 1)) calc(var(--sand-hue) + (3 * var(--palette-hue-rotate-by))));
+      --sand-4: oklch(83% calc(0.16 * var(--palette-chroma, 1)) calc(var(--sand-hue) + (4 * var(--palette-hue-rotate-by))));
+      --sand-5: oklch(74% calc(0.19 * var(--palette-chroma, 1)) calc(var(--sand-hue) + (5 * var(--palette-hue-rotate-by))));
+      --sand-6: oklch(66% calc(0.2 * var(--palette-chroma, 1)) calc(var(--sand-hue) + (6 * var(--palette-hue-rotate-by))));
+      --sand-7: oklch(57% calc(0.21 * var(--palette-chroma, 1)) calc(var(--sand-hue) + (7 * var(--palette-hue-rotate-by))));
+      --sand-8: oklch(49% calc(0.2 * var(--palette-chroma, 1)) calc(var(--sand-hue) + (8 * var(--palette-hue-rotate-by))));
+      --sand-9: oklch(44% calc(0.19 * var(--palette-chroma, 1)) calc(var(--sand-hue) + (9 * var(--palette-hue-rotate-by))));
+      --sand-10: oklch(40% calc(0.17 * var(--palette-chroma, 1)) calc(var(--sand-hue) + (10 * var(--palette-hue-rotate-by))));
+      --sand-11: oklch(36% calc(0.15 * var(--palette-chroma, 1)) calc(var(--sand-hue) + (11 * var(--palette-hue-rotate-by))));
+      --sand-12: oklch(31% calc(0.12 * var(--palette-chroma, 1)) calc(var(--sand-hue) + (12 * var(--palette-hue-rotate-by))));
+      --sand-13: oklch(27% calc(0.09 * var(--palette-chroma, 1)) calc(var(--sand-hue) + (13 * var(--palette-hue-rotate-by))));
+      --sand-14: oklch(23% calc(0.07 * var(--palette-chroma, 1)) calc(var(--sand-hue) + (14 * var(--palette-hue-rotate-by))));
+      --sand-15: oklch(18% calc(0.05 * var(--palette-chroma, 1)) calc(var(--sand-hue) + (15 * var(--palette-hue-rotate-by))));
+
+      /* Camo */
+      --camo-0: oklch(99% calc(0.03 * var(--palette-chroma, 1)) calc(var(--camo-hue) + (0 * var(--palette-hue-rotate-by))));
+      --camo-1: oklch(98% calc(0.06 * var(--palette-chroma, 1)) calc(var(--camo-hue) + (1 * var(--palette-hue-rotate-by))));
+      --camo-2: oklch(96% calc(0.1 * var(--palette-chroma, 1)) calc(var(--camo-hue) + (2 * var(--palette-hue-rotate-by))));
+      --camo-3: oklch(91% calc(0.12 * var(--palette-chroma, 1)) calc(var(--camo-hue) + (3 * var(--palette-hue-rotate-by))));
+      --camo-4: oklch(83% calc(0.16 * var(--palette-chroma, 1)) calc(var(--camo-hue) + (4 * var(--palette-hue-rotate-by))));
+      --camo-5: oklch(74% calc(0.19 * var(--palette-chroma, 1)) calc(var(--camo-hue) + (5 * var(--palette-hue-rotate-by))));
+      --camo-6: oklch(66% calc(0.2 * var(--palette-chroma, 1)) calc(var(--camo-hue) + (6 * var(--palette-hue-rotate-by))));
+      --camo-7: oklch(57% calc(0.21 * var(--palette-chroma, 1)) calc(var(--camo-hue) + (7 * var(--palette-hue-rotate-by))));
+      --camo-8: oklch(49% calc(0.2 * var(--palette-chroma, 1)) calc(var(--camo-hue) + (8 * var(--palette-hue-rotate-by))));
+      --camo-9: oklch(44% calc(0.19 * var(--palette-chroma, 1)) calc(var(--camo-hue) + (9 * var(--palette-hue-rotate-by))));
+      --camo-10: oklch(40% calc(0.17 * var(--palette-chroma, 1)) calc(var(--camo-hue) + (10 * var(--palette-hue-rotate-by))));
+      --camo-11: oklch(36% calc(0.15 * var(--palette-chroma, 1)) calc(var(--camo-hue) + (11 * var(--palette-hue-rotate-by))));
+      --camo-12: oklch(31% calc(0.12 * var(--palette-chroma, 1)) calc(var(--camo-hue) + (12 * var(--palette-hue-rotate-by))));
+      --camo-13: oklch(27% calc(0.09 * var(--palette-chroma, 1)) calc(var(--camo-hue) + (13 * var(--palette-hue-rotate-by))));
+      --camo-14: oklch(23% calc(0.07 * var(--palette-chroma, 1)) calc(var(--camo-hue) + (14 * var(--palette-hue-rotate-by))));
+      --camo-15: oklch(18% calc(0.05 * var(--palette-chroma, 1)) calc(var(--camo-hue) + (15 * var(--palette-hue-rotate-by))));
+
+      /* Jungle */
+      --jungle-0: oklch(99% calc(0.03 * var(--palette-chroma, 1)) calc(var(--jungle-hue) + (0 * var(--palette-hue-rotate-by))));
+      --jungle-1: oklch(98% calc(0.06 * var(--palette-chroma, 1)) calc(var(--jungle-hue) + (1 * var(--palette-hue-rotate-by))));
+      --jungle-2: oklch(96% calc(0.1 * var(--palette-chroma, 1)) calc(var(--jungle-hue) + (2 * var(--palette-hue-rotate-by))));
+      --jungle-3: oklch(91% calc(0.12 * var(--palette-chroma, 1)) calc(var(--jungle-hue) + (3 * var(--palette-hue-rotate-by))));
+      --jungle-4: oklch(83% calc(0.16 * var(--palette-chroma, 1)) calc(var(--jungle-hue) + (4 * var(--palette-hue-rotate-by))));
+      --jungle-5: oklch(74% calc(0.19 * var(--palette-chroma, 1)) calc(var(--jungle-hue) + (5 * var(--palette-hue-rotate-by))));
+      --jungle-6: oklch(66% calc(0.2 * var(--palette-chroma, 1)) calc(var(--jungle-hue) + (6 * var(--palette-hue-rotate-by))));
+      --jungle-7: oklch(57% calc(0.21 * var(--palette-chroma, 1)) calc(var(--jungle-hue) + (7 * var(--palette-hue-rotate-by))));
+      --jungle-8: oklch(49% calc(0.2 * var(--palette-chroma, 1)) calc(var(--jungle-hue) + (8 * var(--palette-hue-rotate-by))));
+      --jungle-9: oklch(44% calc(0.19 * var(--palette-chroma, 1)) calc(var(--jungle-hue) + (9 * var(--palette-hue-rotate-by))));
+      --jungle-10: oklch(40% calc(0.17 * var(--palette-chroma, 1)) calc(var(--jungle-hue) + (10 * var(--palette-hue-rotate-by))));
+      --jungle-11: oklch(36% calc(0.15 * var(--palette-chroma, 1)) calc(var(--jungle-hue) + (11 * var(--palette-hue-rotate-by))));
+      --jungle-12: oklch(31% calc(0.12 * var(--palette-chroma, 1)) calc(var(--jungle-hue) + (12 * var(--palette-hue-rotate-by))));
+      --jungle-13: oklch(27% calc(0.09 * var(--palette-chroma, 1)) calc(var(--jungle-hue) + (13 * var(--palette-hue-rotate-by))));
+      --jungle-14: oklch(23% calc(0.07 * var(--palette-chroma, 1)) calc(var(--jungle-hue) + (14 * var(--palette-hue-rotate-by))));
+      --jungle-15: oklch(18% calc(0.05 * var(--palette-chroma, 1)) calc(var(--jungle-hue) + (15 * var(--palette-hue-rotate-by))));
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    @layer support.demo {
+      html {
+        color-scheme: light dark;
+        --contrast-oklch: min(max(((l - 0.625) * -infinity), 0), 1);
+
+        --s-spacing-none: 0;
+        --s-spacing-xxs: var(--size-1);
+        --s-spacing-xs: var(--size-2);
+        --s-spacing-sm: var(--size-3);
+        --s-spacing-md: var(--size-5);
+        --s-spacing-lg: var(--size-7);
+        --s-spacing-xl: var(--size-9);
+        --s-spacing-xxl: var(--size-11);
+        --headline: var(--font-weight-6) var(--font-size-3) / var(--font-lineheight-1) var(--font-system-ui);
+        --body: var(--font-weight-4) var(--font-size-1) / var(--font-lineheight-3) var(--font-system-ui);
+      }
+
+      body {
+        font: var(--body);
+      }
+
+      .section {
+        container-type: inline-size;
+        padding: var(--s-spacing-lg);
+      }
+
+      .color-palette {
+        list-style: none;
+        padding: var(--s-spacing-none);
+        display: grid;
+        gap: var(--s-spacing-xl);
+      }
+
+      .color-set {
+        display: grid;
+        gap: var(--s-spacing-sm);
+      }
+
+      .color-title {
+        font: var(--headline);
+      }
+
+      .color-list {
+        padding: var(--s-spacing-none);
+        list-style: none;
+        display: grid;
+        grid-auto-flow: column;
+        place-content: start;
+        overflow-inline: auto;
+      }
+
+      .color-list-item {
+        --on-surface: oklch(from var(--surface) var(--contrast-oklch) 0 h);
+        inline-size: max(50px, 6.25cqi);
+        aspect-ratio: var(--ratio-portrait);
+        display: grid;
+        place-items: center;
+        background-color: var(--surface);
+        color: var(--on-surface);
+      }
+    }
